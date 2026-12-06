@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3ed">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+  <title>FORMA — кухни на заказ | Каталог и калькулятор</title>
+  <meta name="description" content="Демонстрационная студия кухонь на заказ FORMA. Шесть интерьерных концепций, выбор материалов и онлайн-калькулятор стоимости кухни по вашим размерам.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="FORMA — кухни на заказ">
+  <meta property="og:description" content="Шесть концепций кухонь и калькулятор стоимости по вашим размерам.">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К основному содержанию</a>
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="FORMA — к началу страницы">
+        <span class="brand-name">FORMA<span class="brand-point"></span></span>
+        <span class="brand-sub">Кухни на заказ</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
+        <span class="menu-lines" aria-hidden="true"></span><span class="sr-only">Меню</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <a href="#projects">Проекты</a>
+        <a href="#calculator">Калькулятор</a>
+        <a href="#process">Как мы работаем</a>
+        <a href="#faq">Вопросы</a>
+        <a class="button button-outline mobile-cta" href="#request">Обсудить проект <span class="arrow" aria-hidden="true"></span></a>
+      </nav>
+      <a class="button button-outline header-cta" href="#request">Обсудить проект <span class="arrow" aria-hidden="true"></span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="assets/images/hero.webp" srcset="assets/images/hero-small.webp 768w, assets/images/hero.webp 1672w" sizes="100vw" width="1672" height="941" alt="Кухня с фасадами из тёплого дерева и островом из травертина" fetchpriority="high">
+      <div class="wrap hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow">Студия индивидуальных кухонь</p>
+          <h1 id="hero-title">Кухни по вашей <em>мерке</em></h1>
+          <p class="hero-description">Проектируем и изготавливаем кухни под ваш дом, привычки и образ жизни.</p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#projects">Смотреть проекты <span class="arrow" aria-hidden="true"></span></a>
+            <a class="button button-hero-outline" href="#calculator">Рассчитать стоимость</a>
+          </div>
+        </div>
+        <div class="hero-caption"><span aria-hidden="true"></span> Дуб и травертин</div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Коллекция</p>
+          <h2 id="projects-title">Шесть характеров</h2>
+        </div>
+        <p>От тёплого минимализма до мягкой классики. Выберите кухню, которая близка вам по настроению.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Фильтр по стилю" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">Все кухни</button>
+        <button type="button" data-filter="modern" aria-pressed="false">Современные</button>
+        <button type="button" data-filter="classic" aria-pressed="false">Классика</button>
+        <button type="button" data-filter="loft" aria-pressed="false">Лофт</button>
+        <button type="button" data-filter="japandi" aria-pressed="false">Джапанди</button>
+      </div>
+      <p class="sr-only" id="filter-status" role="status"></p>
+      <div class="project-grid">
+        <article class="project" data-style="modern" data-project="warm-oak">
+          <div class="project-image"><img src="assets/images/warm-oak.webp" alt="Дубовая кухня с каменным островом и деревянными табуретами" width="506" height="506" loading="lazy" decoding="async"></div>
+          <div class="project-info">
+            <p class="project-style">Современный минимализм</p>
+            <h3>Тёплый дуб</h3>
+            <p class="project-materials">Шпон дуба · кварцевый агломерат</p>
+            <button type="button" class="project-open" aria-label="Подробнее о кухне «Тёплый дуб»" hidden><span class="arrow" aria-hidden="true"></span></button>
+          </div>
+        </article>
+        <article class="project" data-style="classic" data-project="ivory">
+          <div class="project-image"><img src="assets/images/ivory.webp" alt="Светлая рамочная кухня с латунными светильниками" width="506" height="506" loading="lazy" decoding="async"></div>
+          <div class="project-info">
+            <p class="project-style">Неоклассика</p>
+            <h3>Айвори</h3>
+            <p class="project-materials">МДФ в эмали · кварцевый агломерат</p>
+            <button type="button" class="project-open" aria-label="Подробнее о кухне «Айвори»" hidden><span class="arrow" aria-hidden="true"></span></button>
+          </div>
+        </article>
+        <article class="project" data-style="loft" data-project="graphite">
+          <div class="project-image"><img src="assets/images/graphite.webp" alt="Графитовая кухня с островом и открытой потолочной балкой" width="506" height="506" loading="lazy" decoding="async"></div>
+          <div class="project-info">
+            <p class="project-style">Лофт</p>
+            <h3>Графит</h3>
+            <p class="project-materials">МДФ в эмали · компакт-плита</p>
+            <button type="button" class="project-open" aria-label="Подробнее о кухне «Графит»" hidden><span class="arrow" aria-hidden="true"></span></button>
+          </div>
+        </article>
+        <article class="project" data-style="japandi" data-project="linen">
+          <div class="project-image"><img src="assets/images/linen.webp" alt="Кухня из светлого дерева с бумажным светильником и льняными фасадами" width="506" height="506" loading="lazy" decoding="async"></div>
+          <div class="project-info">
+            <p class="project-style">Джапанди</p>
+            <h3>Лён</h3>
+            <p class="project-materials">Шпон ясеня · компакт-плита</p>
+            <button type="button" class="project-open" aria-label="Подробнее о кухне «Лён»" hidden><span class="arrow" aria-hidden="true"></span></button>
+          </div>
+        </article>
+        <article class="project" data-style="modern" data-project="walnut">
+          <div class="project-image"><img src="assets/images/walnut.webp" alt="Кухня с фасадами из тёмного ореха и островом со светлыми прожилками" width="506" height="506" loading="lazy" decoding="async"></div>
+          <div class="project-info">
+            <p class="project-style">Современный стиль</p>
+            <h3>Тёмный орех</h3>
+            <p class="project-materials">Шпон ореха · керамогранит</p>
+            <button type="button" class="project-open" aria-label="Подробнее о кухне «Тёмный орех»" hidden><span class="arrow" aria-hidden="true"></span></button>
+          </div>
+        </article>
+        <article class="project" data-style="classic" data-project="sage">
+          <div class="project-image"><img src="assets/images/sage.webp" alt="Шалфейная кухня с рамочными фасадами и арочным окном в сад" width="506" height="506" loading="lazy" decoding="async"></div>
+          <div class="project-info">
+            <p class="project-style">Французский кантри</p>
+            <h3>Шалфей</h3>
+            <p class="project-materials">МДФ в эмали · кварцевый агломерат</p>
+            <button type="button" class="project-open" aria-label="Подробнее о кухне «Шалфей»" hidden><span class="arrow" aria-hidden="true"></span></button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="calculator section" id="calculator" aria-labelledby="calculator-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Калькулятор</p>
+            <h2 id="calculator-title" tabindex="-1">Сколько стоит кухня?</h2>
+          </div>
+          <p>Выберите планировку, размеры и материалы. Предварительная сумма изменится сразу.</p>
+        </div>
+        <noscript><p class="noscript-note">Включите JavaScript для расчёта стоимости.</p></noscript>
+        <div class="calc-grid" hidden>
+          <form class="calc-form" id="cost-form" autocomplete="off">
+            <fieldset>
+              <legend>Планировка</legend>
+              <div class="layout-options">
+                <label><input type="radio" name="layout" value="straight" checked><span class="layout-shape straight" aria-hidden="true"></span>Прямая</label>
+                <label><input type="radio" name="layout" value="corner"><span class="layout-shape corner" aria-hidden="true"></span>Угловая</label>
+                <label><input type="radio" name="layout" value="u"><span class="layout-shape u-shape" aria-hidden="true"></span>П-образная</label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Длина вдоль стен, м</legend>
+              <p class="field-hint" id="dimension-hint">Укажите от 1 до 8 м на каждую сторону с точностью до 0,1 м.</p>
+              <div class="dimension-fields">
+                <label>Сторона А<input type="text" inputmode="decimal" maxlength="4" value="3,0" id="side-a" aria-describedby="dimension-hint" required></label>
+                <label hidden>Сторона Б<input type="text" inputmode="decimal" maxlength="4" value="2,0" id="side-b" aria-describedby="dimension-hint" required disabled></label>
+                <label hidden>Сторона В<input type="text" inputmode="decimal" maxlength="4" value="2,0" id="side-c" aria-describedby="dimension-hint" required disabled></label>
+              </div>
+            </fieldset>
+            <div class="material-fields">
+              <label>Фасады
+                <select id="facade">
+                  <option value="laminate">ЛДСП</option>
+                  <option value="enamel" selected>МДФ в эмали</option>
+                  <option value="veneer">Натуральный шпон</option>
+                  <option value="solid">Массив дерева</option>
+                </select>
+              </label>
+              <label>Столешница
+                <select id="countertop">
+                  <option value="hpl">Ламинат HPL</option>
+                  <option value="compact">Компакт-плита</option>
+                  <option value="quartz">Кварцевый агломерат</option>
+                  <option value="ceramic">Керамогранит</option>
+                </select>
+              </label>
+            </div>
+            <fieldset>
+              <legend>Дополнительные опции</legend>
+              <div class="extras">
+                <label><input type="checkbox" value="12000"><span>Подсветка рабочей зоны</span><span class="extra-price">+12 000 ₽</span></label>
+                <label><input type="checkbox" value="18000"><span>Органайзеры для ящиков</span><span class="extra-price">+18 000 ₽</span></label>
+                <label><input type="checkbox" value="55000"><span>Кухонный остров</span><span class="extra-price">+55 000 ₽</span></label>
+              </div>
+            </fieldset>
+          </form>
+          <aside class="estimate" aria-labelledby="estimate-title">
+            <div class="estimate-image"><img src="assets/images/samples.webp" alt="" width="760" height="420" loading="lazy" decoding="async"></div>
+            <div class="estimate-info">
+              <p id="estimate-title">Ориентировочная стоимость</p>
+              <output id="cost" for="side-a side-b side-c facade countertop" aria-labelledby="estimate-title" aria-live="polite">207 000 ₽</output>
+              <p class="estimate-note" id="estimate-note">Демонстрационная цена мебели и столешницы. Техника, доставка и монтаж рассчитываются отдельно.</p>
+              <a class="button button-sand" id="use-estimate" href="#request">К заявке с расчётом <span class="arrow" aria-hidden="true"></span></a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="process" aria-labelledby="process-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Как мы работаем</p>
+          <h2 id="process-title">От эскиза до монтажа</h2>
+        </div>
+        <p>На каждом этапе понятно, какие решения пора принять и что будет дальше.</p>
+      </div>
+      <ol class="process-list">
+        <li><span class="step-number" aria-hidden="true">01</span><h3>Знакомство и замер</h3><p>Обсуждаем ваши привычки и пожелания, снимаем размеры и отмечаем выводы коммуникаций.</p></li>
+        <li><span class="step-number" aria-hidden="true">02</span><h3>Проект и смета</h3><p>Предлагаем планировку, подбираем материалы, согласовываем чертежи и комплектацию.</p></li>
+        <li><span class="step-number" aria-hidden="true">03</span><h3>Изготовление</h3><p>Делаем корпуса и фасады по чертежам, проверяем отделку и работу фурнитуры.</p></li>
+        <li><span class="step-number" aria-hidden="true">04</span><h3>Доставка и монтаж</h3><p>Привозим и собираем кухню, регулируем фасады и объясняем, как ухаживать за поверхностями.</p></li>
+      </ol>
+    </section>
+
+    <section class="benefits" aria-labelledby="benefits-title">
+      <div class="wrap benefits-inner">
+        <figure class="benefits-photo">
+          <img src="assets/images/craftsmanship.webp" alt="Стык фасадов из шпона ореха и светлой каменной столешницы" width="760" height="690" loading="lazy" decoding="async">
+        </figure>
+        <div class="benefits-copy">
+          <p class="eyebrow">Подход FORMA</p>
+          <h2 id="benefits-title">Внимание к деталям</h2>
+          <dl class="benefits-list">
+            <div><dt>Планировка по вашим привычкам</dt><dd>Учитываем рост, привычный порядок готовки и то, чем вы пользуетесь каждый день.</dd></div>
+            <div><dt>Материалы можно сравнить</dt><dd>Подбираем фасады и столешницу вместе, чтобы оценить оттенок, текстуру и требования к уходу.</dd></div>
+            <div><dt>Понятная комплектация</dt><dd>В смете отдельно показываем мебель, материалы, опции и монтаж.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap faq" id="faq" aria-labelledby="faq-title">
+      <div>
+        <p class="eyebrow">Частые вопросы</p>
+        <h2 id="faq-title">Перед началом проекта</h2>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>С чего начать, если у меня пока нет точных размеров?</summary>
+          <p>Для первого обсуждения достаточно приблизительной длины стен и плана помещения. Перед изготовлением понадобится точный замер с учётом коммуникаций и отделки.</p>
+        </details>
+        <details>
+          <summary>Что входит в расчёт на сайте?</summary>
+          <p>Калькулятор оценивает мебель, столешницу и выбранные опции. Технику, доставку и монтаж считают отдельно после замера и согласования проекта.</p>
+        </details>
+        <details>
+          <summary>Сколько времени занимает изготовление?</summary>
+          <p>Для примера можно ориентироваться на 6–10 недель после согласования проекта. Срок зависит от сложности фасадов, наличия материалов и комплектации.</p>
+        </details>
+        <details>
+          <summary>Можно ли встроить технику, которая у меня уже есть?</summary>
+          <p>Да, при проектировании понадобятся модели приборов или монтажные схемы. По ним закладывают размеры ниш, вентиляционные зазоры и точки подключения.</p>
+        </details>
+        <details>
+          <summary>Можно ли изменить кухню из каталога?</summary>
+          <p>Да. Концепции показывают сочетания материалов и цветов. Планировку, размеры, фасады и наполнение можно подобрать под своё помещение.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="request-section section" id="request" aria-labelledby="request-title">
+      <div class="wrap request-inner">
+        <div class="request-copy">
+          <p class="eyebrow">Ваш проект</p>
+          <h2 id="request-title">Обсудим вашу кухню</h2>
+          <p id="request-note">Это демонстрационная заявка. Выберите параметры проекта. Форма работает в браузере без контактных данных, отправки и сохранения.</p>
+        </div>
+        <div class="request-content">
+          <noscript><p class="noscript-note">Включите JavaScript, чтобы попробовать форму.</p></noscript>
+          <form class="request-form" id="request-form" aria-describedby="request-note" autocomplete="off" hidden>
+            <div id="attached-estimate" class="attached-estimate" hidden>
+              <p id="attached-description"></p>
+              <button id="remove-estimate" type="button" aria-label="Убрать расчёт">×</button>
+            </div>
+            <div class="request-fields">
+              <label>Какая планировка вам нужна?
+                <select id="request-layout" required>
+                  <option value="">Выберите планировку</option>
+                  <option value="straight">Прямая</option>
+                  <option value="corner">Угловая</option>
+                  <option value="u">П-образная</option>
+                  <option value="undecided">Пока не определились</option>
+                </select>
+              </label>
+              <label>На каком этапе вы сейчас?
+                <select id="request-stage" required>
+                  <option value="">Выберите этап</option>
+                  <option>Собираю идеи</option>
+                  <option>Планирую ремонт</option>
+                  <option>Помещение готово к замеру</option>
+                </select>
+              </label>
+            </div>
+            <button class="button button-dark" type="submit">Сформировать заявку <span class="arrow" aria-hidden="true"></span></button>
+          </form>
+          <section class="request-result" id="request-result" aria-labelledby="request-result-title" hidden>
+            <h3 tabindex="-1" id="request-result-title">Демонстрационная заявка готова</h3>
+            <p id="request-summary"></p>
+            <p>Результат показан только на этой странице.</p>
+            <button class="button button-outline" id="edit-request" type="button">Изменить параметры</button>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top" aria-label="FORMA — к началу страницы">
+        <span class="brand-name">FORMA<span class="brand-point"></span></span>
+        <span class="brand-sub">Кухни на заказ</span>
+      </a>
+      <p>FORMA — демонстрационный проект.<br>Интерьеры в каталоге — визуализации концепций.</p>
+      <a class="back-top" href="#top">Наверх <span class="arrow arrow-up" aria-hidden="true"></span></a>
+    </div>
+  </footer>
+
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" type="button" aria-label="Закрыть" autofocus>×</button>
+    <div class="dialog-image"><img id="dialog-image" src="assets/images/warm-oak.webp" width="506" height="506" alt="" loading="lazy"></div>
+    <div class="dialog-copy">
+      <p class="eyebrow" id="dialog-style"></p>
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-description"></p>
+      <p class="dialog-materials" id="dialog-materials"></p>
+      <a class="button button-dark" href="#calculator" id="dialog-calculate">Рассчитать с этими материалами <span class="arrow" aria-hidden="true"></span></a>
+    </div>
+  </dialog>
+</body>
+</html>
